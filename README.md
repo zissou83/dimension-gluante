@@ -8,6 +8,6 @@ Une patate chaude délirante pour 1 à 4 joueurs : attrape la bestiole, fais le 
 
 Sans compte et sans installation : c'est une page web (`index.html`), à servir telle quelle.
 
-La mise en relation des téléphones passe par le serveur public de PeerJS, puis ils communiquent directement entre eux.
+Chaque téléphone a besoin d'une connexion à Internet (wifi ou carte SIM), pas forcément la même. La mise en relation passe par le serveur public de PeerJS, puis les téléphones communiquent directement. Si le réseau l'empêche, les messages passent, chiffrés, par des serveurs MQTT publics de test (EMQX, HiveMQ) : suffisant pour essayer, à remplacer par un serveur dédié pour un vrai lancement.
 
-Bibliothèques : PeerJS (MIT), qrcode-generator (MIT, licence dans le fichier), police Chewy (Apache 2.0). Voir `licences/`.
+Bibliothèques : PeerJS (MIT), MQTT.js (MIT), qrcode-generator (MIT, licence dans le fichier), police Chewy (Apache 2.0). Voir `licences/`.
